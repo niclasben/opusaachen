@@ -6,7 +6,7 @@ export const practice = {
   zip: '52076',
   city: 'Aachen',
   phone: '+49 173 5290924',
-  email: 'info@opus-aachen.de',
+  email: 'opus@benning-aachen.de',
   /** Buchungslink aus Tomedo. Solange leer, erscheint nur E-Mail. */
   bookingUrl: '',
   /** z. B. [['Montag', '08:00–14:00']]. Solange leer, erscheint ein Platzhalter. */
