@@ -7,11 +7,6 @@ const tiles = [
   ...services,
   { slug: 'minimalinvasive-eingriffe', title: 'Minimalinvasive Eingriffe', teaser: 'Moderne Diagnostik und Therapie des Karpaltunnelsyndroms und des schnappenden Fingers.' },
 ];
-const groups = [
-  { title: 'Gelenke, Knochen, Muskeln', slugs: ['muskuloskeletale-probleme', 'arthrose', 'osteoporose'] },
-  { title: 'Gezielte Verfahren', slugs: ['ultraschallgesteuerte-injektionen', 'stosswellentherapie', 'prp-acp'] },
-  { title: 'Schmerz und Hand', slugs: ['akupunktur', 'minimalinvasive-eingriffe'] },
-];
 ---
 <BaseLayout title="OPUS Aachen – Privatpraxis Drs. Elke und Michael Benning" description="Privatpraxis Drs. Elke und Michael Benning für Anästhesie und Orthopädie in Aachen.">
   <section class="container-x grid gap-8 pt-8 pb-16 lg:grid-cols-12 lg:items-center lg:gap-12 lg:pt-12">
@@ -28,24 +23,17 @@ const groups = [
       </div>
     </div>
   </section>
-  <section class="bg-white">
+  <section class="bg-ice">
     <div class="container-x section">
-      <h2 class="text-[length:var(--text-2xl)] font-light">Womit wir Ihnen helfen</h2>
-      {groups.map((g) => (
-        <div class="mt-14 grid gap-6 border-t border-navy pt-8 lg:grid-cols-12">
-          <h3 class="text-[length:var(--text-xl)] font-light lg:col-span-4">{g.title}</h3>
-          <ul class="lg:col-span-8">
-            {g.slugs.map((slug) => tiles.find((t) => t.slug === slug)!).map((t) => (
-              <li class="border-b border-sage/60 last:border-0">
-                <a href={`/leistungen/${t.slug}/`} class="group block py-5 first:pt-0">
-                  <h4 class="text-[length:var(--text-lg)] underline-offset-8 decoration-1 group-hover:underline">{t.title}</h4>
-                  <p class="mt-2 max-w-[var(--measure)] text-sm text-muted">{t.teaser}</p>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      ))}
+      <h2 class="text-[length:var(--text-2xl)] font-light">Leistungen</h2>
+      <ul class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {tiles.map((s) => (
+          <li><a href={`/leistungen/${s.slug}/`} class="group flex h-full flex-col bg-sand p-6 transition-colors hover:bg-white">
+            <h3 class="text-[length:var(--text-lg)] underline-offset-8 decoration-1 group-hover:underline">{s.title}</h3>
+            <p class="mt-3 text-sm text-muted">{s.teaser}</p>
+          </a></li>
+        ))}
+      </ul>
     </div>
   </section>
   <Cta />
