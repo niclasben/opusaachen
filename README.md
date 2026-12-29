@@ -1,4 +1,4 @@
-# opus-aachen.de – Privatpraxis Dr. Elke Benning
+# opus-aachen.de – Privatpraxis Dr. Elke und Michael Benning
 
 Statische Astro-Website im OPUS-Design. Kein CMS.
 
