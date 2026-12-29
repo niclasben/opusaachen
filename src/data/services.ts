@@ -9,8 +9,8 @@ export interface Service {
 
 export const services: Service[] = [
   {
-    slug: 'orthopaedie',
-    title: 'Orthopädie und Unfallchirurgie',
+    slug: 'muskuloskeletale-probleme',
+    title: 'Muskuloskeletale Probleme',
     teaser: 'Beschwerden an Rücken, Gelenken, Muskeln und Sehnen.',
     intro: 'Wir untersuchen Schmerzen und Bewegungseinschränkungen, etwa an Rücken, Schulter, Hüfte oder Knie, auch nach bereits versorgten Verletzungen.',
     sections: [
