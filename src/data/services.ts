@@ -4,7 +4,9 @@ export interface Service {
   title: string;
   teaser: string;
   intro: string;
-  sections: { title: string; text?: string; items?: string[] }[];
+  reasons: string[];
+  approach: string;
+  note: string;
 }
 
 export const services: Service[] = [
@@ -12,72 +14,63 @@ export const services: Service[] = [
     slug: 'muskuloskeletale-probleme',
     title: 'Muskuloskeletale Probleme',
     teaser: 'Wir kümmern uns um Beschwerden an Rücken, Gelenken, Muskeln und Sehnen.',
-    intro: 'Wir untersuchen Schmerzen und Bewegungseinschränkungen, etwa an Rücken, Schulter, Hüfte oder Knie, auch nach bereits versorgten Verletzungen.',
-    sections: [
-      { title: 'Diagnostik', text: 'Am Anfang stehen Gespräch und körperliche Untersuchung. Vorhandene Arztbriefe und Aufnahmen sehen wir mit an. Mit dem Ultraschall lassen sich Sehnen, Muskeln und oberflächliche Gelenkanteile auch in der Bewegung beurteilen.' },
-      { title: 'Behandlung', items: ['Angepasste Belastung, Übungen und Physiotherapie', 'Bei Bedarf Schmerzmedikamente', 'Ultraschallgesteuerte Injektionen oder Stoßwellentherapie in ausgewählten Fällen'] },
-    ],
-  },
-  {
-    slug: 'osteoporose',
-    title: 'Osteoporose',
-    teaser: 'Abklärung Ihres Frakturrisikos, individualisierte Therapie und Vorsorge.',
-    intro: 'Bei Osteoporose nimmt die Stabilität der Knochen ab. Alter, frühere Brüche, bestimmte Erkrankungen und Medikamente wie eine längere Cortisonbehandlung erhöhen das Risiko.',
-    sections: [
-      { title: 'Diagnostik', text: 'Gespräch, Untersuchung, vorhandene Befunde und bei Bedarf Laborwerte und eine Knochendichtemessung (DXA). Der Messwert allein sagt das Bruchrisiko nicht voraus, deshalb beziehen wir weitere Risikofaktoren ein.' },
-      { title: 'Behandlung', items: ['Kraft- und Gleichgewichtstraining, Sturzvorbeugung', 'Ausreichende Versorgung mit Calcium und Vitamin D', 'Medikamente bei erhöhtem Frakturrisiko, nach Besprechung von Nutzen und Nebenwirkungen', 'Verlaufskontrollen'] },
-    ],
-  },
-  {
-    slug: 'ultraschallgesteuerte-injektionen',
-    title: 'Ultraschallgesteuerte Injektionen',
-    teaser: 'Injektionen an Gelenke, Schleimbeutel, Sehnenscheiden und die Wirbelsäule unter direkter Ultraschallkontrolle.',
-    intro: 'Im Ultraschall sind Zielstruktur und Nadel während der Injektion sichtbar. Ob eine Injektion zur Ursache Ihrer Beschwerden passt, klären wir vorher durch eine Untersuchung.',
-    sections: [
-      { title: 'Einsatzgebiete', items: ['Gelenke, zum Beispiel Knie und Schulter', 'Schleimbeutel, Sehnen und Sehnenscheiden', 'Ausgewählte Strukturen an der Wirbelsäule'] },
-      { title: 'Wirkstoffe', text: 'Je nach Befund ein örtliches Betäubungsmittel, Cortison oder Hyaluronsäure.' },
-      { title: 'Nach der Injektion', text: 'Schonen Sie die Stelle vor starker Belastung. Bei deutlich zunehmenden Schmerzen oder Schwellung, starker Rötung oder Fieber melden Sie sich bitte umgehend ärztlich. Über Risiken klären wir Sie vor der Behandlung auf.' },
-    ],
-  },
-  {
-    slug: 'stosswellentherapie',
-    title: 'Stoßwellentherapie',
-    teaser: 'Gezielte Therapie bei Beschwerden der Sehnen und ihrer Ansätze, häufig an Fuß, Schulter und Ellenbogen.',
-    intro: 'Stoßwellen werden von außen über die Haut abgegeben. In Betracht kommen sie zum Beispiel bei Kalkschulter oder anhaltendem Fersenschmerz.',
-    sections: [
-      { title: 'Ablauf', text: 'Nach der Untersuchung wird der Behandlungskopf mit Kontaktgel über die betroffene Stelle geführt. Die Intensität richtet sich nach Befund und Verträglichkeit. Meist sind mehrere Sitzungen geplant.' },
-      { title: 'Eignung', text: 'Nicht für jede Beschwerde geeignet. Gegenanzeigen und Alternativen besprechen wir vorab.' },
-    ],
-  },
-  {
-    slug: 'prp-acp',
-    title: 'PRP / ACP',
-    teaser: 'Moderne Therapie mittels aufbereitetem Eigenblut.',
-    intro: 'Aus einer kleinen Blutprobe wird durch Zentrifugieren plättchenreiches Plasma gewonnen und an die betroffene Stelle injiziert, bei Bedarf unter Ultraschallkontrolle.',
-    sections: [
-      { title: 'Mögliche Anwendungen', items: ['Leichte bis mittlere Kniearthrose mit anhaltenden Beschwerden', 'Chronische Sehnenprobleme, etwa der Tennisellenbogen'] },
-      { title: 'Studienlage', text: 'Die Belege sind nicht für alle Anwendungen gleich gut. Eine Besserung ist möglich, aber nicht sicher. Ein Nachwachsen von Knorpel ist nicht belegt. Kosten und Alternativen besprechen wir vorher.' },
-    ],
-  },
-  {
-    slug: 'akupunktur',
-    title: 'Akupunktur',
-    teaser: 'Zusätzliche Schmerztherapie, insbesondere bei chronischen Schmerzen.',
-    intro: 'Akupunktur bieten wir ergänzend an, etwa bei länger bestehenden Rücken- oder Nackenschmerzen und bei Kniearthrose. Sie ersetzt nicht die Abklärung der Ursache.',
-    sections: [
-      { title: 'Ablauf', text: 'Nach Gespräch und Untersuchung werden feine, sterile Einmalnadeln gesetzt, die für eine bestimmte Zeit verbleiben.' },
-      { title: 'Zu beachten', text: 'Bitte nennen Sie uns blutverdünnende Medikamente und Vorerkrankungen. An den Einstichstellen können kleine Blutungen oder Blutergüsse entstehen. Die Wirkung ist von Person zu Person verschieden.' },
-    ],
+    intro: 'Wenn eine Bewegung schmerzt oder nicht mehr wie gewohnt gelingt, suchen wir zuerst nach der Ursache und planen danach die Behandlung.',
+    reasons: ['Schmerzen an Rücken oder Nacken', 'Beschwerden an Schulter, Hüfte oder Knie', 'Gereizte Muskeln und Sehnen', 'Anhaltende Probleme nach einer versorgten Verletzung'],
+    approach: 'Sie schildern, wann und wobei die Beschwerden auftreten. Wir untersuchen Sie, sehen Ihre Vorbefunde durch und nutzen bei Bedarf den Ultraschall, auch während Sie das Gelenk bewegen.',
+    note: 'Bringen Sie vorhandene Arztbriefe und Aufnahmen zum Termin mit. Ob weitere Bildgebung nötig ist, entscheiden wir nach der Untersuchung.',
   },
   {
     slug: 'arthrose',
     title: 'Arthrose',
     teaser: 'Konservative Therapiemaßnahmen bei Gelenkbeschwerden.',
-    intro: 'Arthrose ist eine Erkrankung des Gelenks, bei der vor allem der Knorpel abgebaut wird. Typisch sind Anlaufschmerz, Belastungsschmerz und eingeschränkte Beweglichkeit.',
-    sections: [
-      { title: 'Diagnostik', text: 'Gespräch und Untersuchung, bei Bedarf Ultraschall, Röntgen oder MRT.' },
-      { title: 'Behandlung', items: ['Bewegungs- und Physiotherapie', 'Medikamente gegen Schmerz und Entzündung, abgestimmt auf Ihre Risiken', 'Ultraschallgesteuerte Injektionen in ausgewählten Fällen', 'Ergänzend Hyaluronsäure oder PRP; die Studienlage ist je nach Gelenk und Stadium unterschiedlich'] },
-      { title: 'Wann eine Operation?', text: 'Wenn Schmerzen und Einschränkungen trotz konservativer Behandlung fortbestehen.' },
-    ],
+    intro: 'Bei Arthrose verändert sich vor allem der Gelenkknorpel. Unser Ziel ist, Beschwerden zu lindern und Beweglichkeit zu erhalten.',
+    reasons: ['Steifigkeit nach Ruhephasen', 'Schmerzen unter Belastung', 'Nachlassende Beweglichkeit an Knie, Hüfte, Hand oder Schulter'],
+    approach: 'Grundlage ist Bewegung in passender Dosierung, oft mit Physiotherapie. Je nach Befund kommen Medikamente oder eine Injektion unter Ultraschallsicht hinzu.',
+    note: 'Zu Hyaluronsäure und PRP ist die Studienlage je nach Gelenk und Stadium uneinheitlich. Eine Operation wird Thema, wenn die konservative Behandlung nicht ausreicht.',
+  },
+  {
+    slug: 'osteoporose',
+    title: 'Osteoporose',
+    teaser: 'Abklärung Ihres Frakturrisikos, individualisierte Therapie und Vorsorge.',
+    intro: 'Osteoporose bleibt oft lange unbemerkt. Eine rechtzeitige Einschätzung hilft, Knochenbrüchen vorzubeugen.',
+    reasons: ['Knochenbruch bei geringem Anlass', 'Abnahme der Körpergröße oder neue Rückenschmerzen', 'Längere Einnahme von Cortison', 'Höheres Lebensalter oder weitere Risikoerkrankungen'],
+    approach: 'Wir erfassen Ihre Vorgeschichte und Ihr Sturzrisiko, ergänzt durch Laborwerte und eine Knochendichtemessung (DXA), wenn dies sinnvoll ist. Daraus leiten wir Training, Ernährungsempfehlungen und bei erhöhtem Risiko eine medikamentöse Therapie ab.',
+    note: 'Die Knochendichte ist nur ein Teil des Bildes. Nutzen und Nebenwirkungen von Medikamenten besprechen wir vor Beginn, den Verlauf kontrollieren wir.',
+  },
+  {
+    slug: 'ultraschallgesteuerte-injektionen',
+    title: 'Ultraschallgesteuerte Injektionen',
+    teaser: 'Injektionen an Gelenke, Schleimbeutel, Sehnenscheiden und die Wirbelsäule unter direkter Ultraschallkontrolle.',
+    intro: 'Der Ultraschall zeigt Nadel und Zielstruktur in Echtzeit. So lässt sich das Medikament gezielt dort einbringen, wo es wirken soll.',
+    reasons: ['Gereizte Gelenke', 'Entzündete Schleimbeutel oder Sehnenscheiden', 'Ausgewählte Beschwerden an der Wirbelsäule'],
+    approach: 'Nach Untersuchung und Aufklärung desinfizieren wir die Haut und führen die Nadel unter Sicht. Verwendet werden je nach Befund örtliche Betäubungsmittel, Cortison oder Hyaluronsäure.',
+    note: 'Belasten Sie die behandelte Stelle zunächst zurückhaltend. Nehmen Schmerz oder Schwellung deutlich zu oder treten Rötung oder Fieber auf, melden Sie sich bitte sofort ärztlich.',
+  },
+  {
+    slug: 'stosswellentherapie',
+    title: 'Stoßwellentherapie',
+    teaser: 'Gezielte Therapie bei Beschwerden der Sehnen und ihrer Ansätze, häufig an Fuß, Schulter und Ellenbogen.',
+    intro: 'Stoßwellen sind kurze Druckimpulse, die ohne Schnitt und ohne Nadel von außen auf das Gewebe wirken.',
+    reasons: ['Kalkablagerungen an der Schulter', 'Hartnäckiger Fersenschmerz', 'Reizungen an Sehnenansätzen, etwa am Ellenbogen'],
+    approach: 'Wir grenzen die schmerzende Struktur ein und führen den Behandlungskopf mit etwas Gel darüber. Die Stärke passen wir an Ihr Empfinden an, meist über mehrere Termine.',
+    note: 'Das Verfahren eignet sich nicht für jede Beschwerde. Gegenanzeigen und andere Möglichkeiten klären wir vorher mit Ihnen.',
+  },
+  {
+    slug: 'prp-acp',
+    title: 'PRP / ACP',
+    teaser: 'Moderne Therapie mittels aufbereitetem Eigenblut.',
+    intro: 'Für PRP beziehungsweise ACP werden Bestandteile Ihres eigenen Blutes konzentriert und an die betroffene Stelle gegeben.',
+    reasons: ['Leichte bis mittlere Arthrose des Kniegelenks', 'Länger bestehende Sehnenreizungen wie der Tennisellenbogen'],
+    approach: 'Wir nehmen wenig Blut ab, trennen es in der Zentrifuge und injizieren das Plasma, bei Bedarf unter Ultraschallkontrolle.',
+    note: 'Die Wirkung ist nicht für alle Anwendungen gleich gut belegt und kann ausbleiben. Neuer Knorpel entsteht dadurch nach heutigem Kenntnisstand nicht nachweislich. Über Kosten und Alternativen sprechen wir vorab.',
+  },
+  {
+    slug: 'akupunktur',
+    title: 'Akupunktur',
+    teaser: 'Zusätzliche Schmerztherapie, insbesondere bei chronischen Schmerzen.',
+    intro: 'Akupunktur kann eine Schmerzbehandlung begleiten. Vorher klären wir, woher die Beschwerden kommen.',
+    reasons: ['Länger bestehende Rücken- oder Nackenschmerzen', 'Schmerzhafte Gelenke, etwa bei Kniearthrose'],
+    approach: 'Feine sterile Einmalnadeln werden an ausgewählten Punkten gesetzt und bleiben eine Weile liegen. Über weitere Sitzungen entscheiden wir gemeinsam nach dem Verlauf.',
+    note: 'Sagen Sie uns, wenn Sie blutverdünnende Medikamente nehmen. Kleine Blutergüsse sind möglich, und die Wirkung fällt unterschiedlich aus.',
   },
 ];
