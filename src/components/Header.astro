@@ -1,0 +1,49 @@
+---
+import Logo from './Logo.astro';
+import BookAppointment from './BookAppointment.astro';
+import { services } from '@/data/services';
+const links = [
+  ...services.map((s) => ({ href: `/leistungen/${s.slug}/`, label: s.title })),
+  { href: '/leistungen/minimalinvasive-eingriffe/', label: 'Minimalinvasive Eingriffe' },
+];
+const pages = [{ href: '/team/', label: 'Team' }, { href: '/praxis/', label: 'Praxis' }, { href: '/kontakt/', label: 'Kontakt' }];
+---
+<header class="site-header">
+  <div class="site-header__inner container-x flex items-center justify-between gap-6">
+    <a href="/" class="text-navy" aria-label="OPUS – Startseite"><Logo class="site-header__logo w-auto" /></a>
+    <nav aria-label="Hauptnavigation" class="hidden md:block">
+      <ul class="flex gap-10 text-sm">
+        <li>
+          <details class="nav-dd relative">
+            <summary class="nav-dd__summary inline-flex cursor-pointer list-none items-center gap-1.5 py-2 underline-offset-8 decoration-1 hover:underline">Leistungen
+              <svg aria-hidden="true" viewBox="0 0 10 6" class="nav-dd__chevron h-1.5 w-2.5" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M1 1l4 4 4-4" /></svg>
+            </summary>
+            <ul class="absolute left-0 top-full z-40 mt-2 min-w-72 border border-sage/40 bg-sand py-2">
+              {links.map((l) => <li><a href={l.href} class="block px-5 py-2 underline-offset-4 decoration-1 hover:underline">{l.label}</a></li>)}
+            </ul>
+          </details>
+        </li>
+        {pages.map((p) => <li><a href={p.href} class="inline-block py-2 underline-offset-8 decoration-1 hover:underline">{p.label}</a></li>)}
+      </ul>
+    </nav>
+    <div class="flex items-center gap-6">
+      <div class="hidden sm:block"><BookAppointment variant="outline" size="sm" /></div>
+      <details class="md:hidden relative">
+        <summary class="list-none cursor-pointer py-2 text-sm">Menü</summary>
+        <ul class="absolute right-0 z-40 mt-4 max-h-[75vh] w-72 space-y-3 overflow-auto border border-sage/40 bg-sand p-6">
+          {links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+          {pages.map((p) => <li class="border-t border-sage/40 pt-3"><a href={p.href}>{p.label}</a></li>)}
+        </ul>
+      </details>
+    </div>
+  </div>
+</header>
+<script>
+  const dropdowns = Array.from(document.querySelectorAll<HTMLDetailsElement>('.nav-dd'));
+  document.addEventListener('click', (e) => dropdowns.forEach((d) => { if (!d.contains(e.target as Node)) d.open = false; }));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') dropdowns.forEach((d) => (d.open = false)); });
+  const root = document.documentElement;
+  const update = () => root.toggleAttribute('data-scrolled', window.scrollY > 80);
+  update();
+  window.addEventListener('scroll', update, { passive: true });
+</script>

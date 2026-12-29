@@ -1,0 +1,22 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageIntro from '@/components/PageIntro.astro';
+import { gmbh } from '@/data/practice';
+const items = [
+  { title: 'Karpaltunnelsyndrom', text: 'Ultraschallgesteuerte Karpaltunnelspaltung.', href: gmbh.cts },
+  { title: 'Schnellender Finger', text: 'Ultraschallgesteuerte Ringbandspaltung.', href: gmbh.trigger },
+];
+---
+<BaseLayout title="Minimalinvasive Eingriffe – OPUS Aachen" description="Eingriffe bei Karpaltunnelsyndrom und schnellendem Finger durch die OPUS Benning GmbH.">
+  <PageIntro title="Minimalinvasive Eingriffe" lead={`Diese Eingriffe führt nicht die Privatpraxis durch, sondern die ${gmbh.name}. Sie ist ein rechtlich eigenständiges Unternehmen am selben Standort; Behandlungsvertrag und Abrechnung laufen über die GmbH.`}>
+    <ul class="mt-14 grid gap-4 sm:grid-cols-2">
+      {items.map((i) => (
+        <li><a href={i.href} class="group block h-full border border-sage/40 p-6 hover:bg-ice">
+          <h2 class="text-[length:var(--text-xl)] font-light">{i.title}</h2>
+          <p class="mt-3 text-sm text-muted">{i.text}</p>
+          <p class="text-link mt-6">Weiter zu opus-benning.de</p>
+        </a></li>
+      ))}
+    </ul>
+  </PageIntro>
+</BaseLayout>

@@ -1,0 +1,48 @@
+/*
+ * OPUS design tokens — single source of truth.
+ * Colors from the OPUS Brand Book. Contrast ratios (WCAG 2.x):
+ *   navy on sand 12.9:1, ink on sand 15.1:1, navy on ice 11.9:1  → AA/AAA for all text
+ *   sage on sand 2.0:1  → NEVER for text or controls on light backgrounds
+ *   sage on navy 6.3:1  → OK for text on dark sections
+ */
+:root {
+  /* Brand palette */
+  --color-navy: #12283d;   /* Primärfarbe */
+  --color-ink: #191919;    /* Sekundärfarbe */
+  --color-ice: #dae7ef;    /* Akzent 01 */
+  --color-sage: #9faaa6;   /* Akzent 02 — decorative / text on dark only */
+  --color-sand: #f0ede9;   /* Akzent 03 */
+  --color-white: #ffffff;
+
+  /* Semantic roles */
+  --color-bg: var(--color-sand);
+  --color-surface: var(--color-white);
+  --color-surface-alt: var(--color-ice);
+  --color-text: var(--color-navy);
+  --color-text-muted: #4a5866; /* navy tint, 6.4:1 on sand */
+  --color-line: var(--color-sage);
+  --color-inverse-bg: var(--color-navy);
+  --color-inverse-text: var(--color-sand);
+  --color-focus: var(--color-navy);
+
+  /* Typography — Grift, self-hosted (see fonts.css) */
+  --font-sans: 'Grift', 'Avenir Next', 'Avenir', 'Segoe UI', system-ui, sans-serif;
+
+  /* Fluid type scale (mobile → desktop) */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1.0625rem;
+  --text-lg: clamp(1.1875rem, 1.1rem + 0.4vw, 1.375rem);
+  --text-xl: clamp(1.5rem, 1.3rem + 0.9vw, 2rem);
+  --text-2xl: clamp(2rem, 1.6rem + 1.8vw, 3rem);
+  --text-3xl: clamp(2.125rem, 1.5rem + 3.2vw, 4.5rem);
+
+  /* Spacing rhythm */
+  --space-section: clamp(5rem, 3.5rem + 7vw, 10rem);
+  --space-gutter: clamp(1rem, 0.5rem + 2.5vw, 3rem);
+  --content-max: 80rem;
+  --measure: 38rem; /* comfortable line length for body copy */
+
+  --radius: 2px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}

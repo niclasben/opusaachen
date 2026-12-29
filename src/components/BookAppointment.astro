@@ -1,0 +1,10 @@
+---
+interface Props { variant?: 'solid' | 'outline' | 'inverse'; size?: 'md' | 'sm' }
+const { variant = 'solid', size = 'md' } = Astro.props;
+const styles = {
+  solid: 'bg-navy text-sand hover:bg-ink',
+  outline: 'border border-navy text-navy hover:bg-navy hover:text-sand',
+  inverse: 'border border-sand/60 text-sand hover:bg-sand hover:text-navy',
+}[variant];
+---
+<a href="/kontakt/" class={`inline-flex items-center text-sm tracking-wide transition-colors duration-300 ${size === 'sm' ? 'px-4 py-2.5' : 'px-6 py-3.5'} ${styles}`}>Termin vereinbaren</a>

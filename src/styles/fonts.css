@@ -1,0 +1,6 @@
+/* Grift (Lineart), self-hosted. Latin subset WOFF2 generated from the brand-book TTFs. */
+@font-face { font-family: 'Grift'; src: url('/fonts/grift-light.woff2') format('woff2'); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Grift'; src: url('/fonts/grift-regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Grift'; src: url('/fonts/grift-italic.woff2') format('woff2'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Grift'; src: url('/fonts/grift-medium.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Grift'; src: url('/fonts/grift-semibold.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }

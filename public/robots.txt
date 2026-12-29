@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Zum Livegang: "Allow: /" und Sitemap: https://opus-aachen.de/sitemap-index.xml

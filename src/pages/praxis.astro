@@ -1,0 +1,15 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageIntro from '@/components/PageIntro.astro';
+import Cta from '@/components/Cta.astro';
+import { gmbh } from '@/data/practice';
+const rooms = ['Empfang', 'Wartebereich', 'Behandlungsraum', 'Eingriffsraum'];
+---
+<BaseLayout title="Praxis – OPUS Aachen" description="Die Praxisräume am Ronheider Berg in Aachen.">
+  <PageIntro title="Unsere Praxis" lead={`Die Privatpraxis Dr. Elke Benning bildet am Standort eine Praxisgemeinschaft mit der ${gmbh.name}: gemeinsame Räume und ein gemeinsamer Auftritt, aber rechtlich getrennte Praxen.`}>
+    <ul class="mt-14 grid gap-4 sm:grid-cols-2">
+      {rooms.map((r) => <li class="shot-brief aspect-[3/2]"><span class="placeholder-tag">Bild folgt</span><p>{r}</p></li>)}
+    </ul>
+  </PageIntro>
+  <Cta />
+</BaseLayout>

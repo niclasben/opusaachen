@@ -1,0 +1,19 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageIntro from '@/components/PageIntro.astro';
+import { practice } from '@/data/practice';
+---
+<BaseLayout title="Impressum – OPUS Aachen" description="Impressum der Privatpraxis Dr. Elke Benning.">
+  <PageIntro title="Impressum">
+    <div class="legal-text mt-10 max-w-[var(--measure)]">
+      <h2>Angaben nach § 5 DDG</h2>
+      <p>{practice.name}<br />Inhaberin: Dr. Elke Benning<br />{practice.street}<br />{practice.zip} {practice.city}</p>
+      <h2>Kontakt</h2><p>Telefon: {practice.phone}<br />E-Mail: {practice.email}</p>
+      <h2>Berufsbezeichnung</h2><p>Ärztin (verliehen in der Bundesrepublik Deutschland)</p>
+      <h2>Zuständige Kammer</h2><p>Ärztekammer Nordrhein, Tersteegenstraße 9, 40474 Düsseldorf</p>
+      <h2>Berufsrechtliche Regelungen</h2><p>Berufsordnung für die nordrheinischen Ärztinnen und Ärzte; Heilberufsgesetz NRW. Abrufbar unter www.aekno.de.</p>
+      <h2>Verantwortlich nach § 18 Abs. 2 MStV</h2><p>Dr. Elke Benning, Anschrift wie oben</p>
+      <p class="mt-8"><span class="placeholder-tag">Platzhalter</span> Berufshaftpflicht, ggf. USt-IdNr.</p>
+    </div>
+  </PageIntro>
+</BaseLayout>

@@ -1,0 +1,24 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageIntro from '@/components/PageIntro.astro';
+import { practice, tel } from '@/data/practice';
+const route = `https://www.openstreetmap.org/search?query=${encodeURIComponent(`${practice.street}, ${practice.zip} ${practice.city}`)}`;
+---
+<BaseLayout title="Kontakt und Termin – OPUS Aachen" description="Termin per Telefon, E-Mail oder online vereinbaren.">
+  <PageIntro title="Termin vereinbaren" lead="Für PrivatpatientInnen, Beihilfeberechtigte und SelbstzahlerInnen.">
+    <div class="mt-12 flex flex-wrap gap-4">
+      {practice.bookingUrl
+        ? <a href={practice.bookingUrl} rel="noopener" target="_blank" class="bg-navy px-6 py-3.5 text-sm text-sand">Online buchen</a>
+        : <p><span class="placeholder-tag">Platzhalter</span> Online-Buchung folgt</p>}
+    </div>
+    <div class="mt-14 grid gap-10 border-t border-sage/60 pt-10 md:grid-cols-3">
+      <div><h2 class="text-[length:var(--text-lg)]">Telefon und E-Mail</h2><p class="mt-3"><a href={tel} class="text-link">{practice.phone}</a><br /><a href={`mailto:${practice.email}`} class="text-link">{practice.email}</a></p><p class="mt-3 text-sm text-muted">Bitte senden Sie keine Befunde per E-Mail.</p></div>
+      <div><h2 class="text-[length:var(--text-lg)]">Adresse</h2><address class="mt-3 not-italic">{practice.street}<br />{practice.zip} {practice.city}</address><a href={route} class="text-link mt-2" rel="noopener" target="_blank">Route anzeigen</a></div>
+      <div><h2 class="text-[length:var(--text-lg)]">Sprechzeiten</h2>
+        {practice.hours.length
+          ? <dl class="mt-3">{practice.hours.map(([d, t]) => <div class="flex justify-between gap-4"><dt>{d}</dt><dd>{t}</dd></div>)}</dl>
+          : <p class="mt-3"><span class="placeholder-tag">Platzhalter</span> Nach Vereinbarung</p>}
+      </div>
+    </div>
+  </PageIntro>
+</BaseLayout>

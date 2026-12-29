@@ -1,0 +1,37 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import BookAppointment from '@/components/BookAppointment.astro';
+import Cta from '@/components/Cta.astro';
+import { services } from '@/data/services';
+const tiles = [
+  ...services,
+  { slug: 'minimalinvasive-eingriffe', title: 'Minimalinvasive Eingriffe', teaser: 'Karpaltunnelsyndrom und schnellender Finger.' },
+];
+---
+<BaseLayout title="OPUS Aachen – Privatpraxis Dr. Elke Benning" description="Orthopädische Privatpraxis Dr. Elke Benning in Aachen.">
+  <section class="container-x pt-8 pb-16">
+    <div class="shot-brief aspect-[4/3] sm:aspect-auto sm:h-[clamp(14rem,43vh,36rem)]"><span class="placeholder-tag">Bild folgt</span><p>Praxisfoto im Querformat.</p></div>
+    <div class="mt-10 grid gap-6 lg:grid-cols-12 lg:gap-12">
+      <h1 class="text-[length:var(--text-2xl)] font-light leading-[1.1] lg:col-span-5">Präzision, die bewegt.</h1>
+      <div class="lg:col-span-6 lg:col-start-7">
+        <p class="font-medium">Privatpraxis Dr. Elke Benning</p>
+        <p class="mt-3 max-w-[var(--measure)] text-muted">Wir untersuchen und behandeln Beschwerden des Bewegungsapparats. Am Anfang stehen das Gespräch und die körperliche Untersuchung, ergänzt durch Ultraschall. Daraus entsteht ein Behandlungsplan, den wir gemeinsam besprechen.</p>
+        <div class="mt-8"><BookAppointment /></div>
+      </div>
+    </div>
+  </section>
+  <section class="bg-ice">
+    <div class="container-x section">
+      <h2 class="text-[length:var(--text-2xl)] font-light">Leistungen</h2>
+      <ul class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {tiles.map((s) => (
+          <li><a href={`/leistungen/${s.slug}/`} class="group flex h-full flex-col bg-sand p-6 transition-colors hover:bg-white">
+            <h3 class="text-[length:var(--text-lg)] underline-offset-8 decoration-1 group-hover:underline">{s.title}</h3>
+            <p class="mt-3 text-sm text-muted">{s.teaser}</p>
+          </a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+  <Cta />
+</BaseLayout>
