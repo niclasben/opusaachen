@@ -11,7 +11,7 @@ export const services: Service[] = [
   {
     slug: 'muskuloskeletale-probleme',
     title: 'Muskuloskeletale Probleme',
-    teaser: 'Beschwerden an Rücken, Gelenken, Muskeln und Sehnen.',
+    teaser: 'Wir kümmern uns um Beschwerden an Rücken, Gelenken, Muskeln und Sehnen.',
     intro: 'Wir untersuchen Schmerzen und Bewegungseinschränkungen, etwa an Rücken, Schulter, Hüfte oder Knie, auch nach bereits versorgten Verletzungen.',
     sections: [
       { title: 'Diagnostik', text: 'Am Anfang stehen Gespräch und körperliche Untersuchung. Vorhandene Arztbriefe und Aufnahmen sehen wir mit an. Mit dem Ultraschall lassen sich Sehnen, Muskeln und oberflächliche Gelenkanteile auch in der Bewegung beurteilen.' },
@@ -21,7 +21,7 @@ export const services: Service[] = [
   {
     slug: 'osteoporose',
     title: 'Osteoporose',
-    teaser: 'Abklärung des Frakturrisikos und Behandlung.',
+    teaser: 'Abklärung Ihres Frakturrisikos, individualisierte Therapie und Vorsorge.',
     intro: 'Bei Osteoporose nimmt die Stabilität der Knochen ab. Alter, frühere Brüche, bestimmte Erkrankungen und Medikamente wie eine längere Cortisonbehandlung erhöhen das Risiko.',
     sections: [
       { title: 'Diagnostik', text: 'Gespräch, Untersuchung, vorhandene Befunde und bei Bedarf Laborwerte und eine Knochendichtemessung (DXA). Der Messwert allein sagt das Bruchrisiko nicht voraus, deshalb beziehen wir weitere Risikofaktoren ein.' },
@@ -31,7 +31,7 @@ export const services: Service[] = [
   {
     slug: 'ultraschallgesteuerte-injektionen',
     title: 'Ultraschallgesteuerte Injektionen',
-    teaser: 'Injektionen an Gelenke, Schleimbeutel und Sehnenscheiden unter Sicht.',
+    teaser: 'Injektionen an Gelenke, Schleimbeutel, Sehnenscheiden und die Wirbelsäule unter direkter Ultraschallkontrolle.',
     intro: 'Im Ultraschall sind Zielstruktur und Nadel während der Injektion sichtbar. Ob eine Injektion zur Ursache Ihrer Beschwerden passt, klären wir vorher durch eine Untersuchung.',
     sections: [
       { title: 'Einsatzgebiete', items: ['Gelenke, zum Beispiel Knie und Schulter', 'Schleimbeutel, Sehnen und Sehnenscheiden', 'Ausgewählte Strukturen an der Wirbelsäule'] },
@@ -42,7 +42,7 @@ export const services: Service[] = [
   {
     slug: 'stosswellentherapie',
     title: 'Stoßwellentherapie',
-    teaser: 'Für ausgewählte Sehnenbeschwerden und Sehnenansätze.',
+    teaser: 'Gezielte Therapie bei Beschwerden der Sehnen und ihrer Ansätze, häufig an Fuß, Schulter und Ellenbogen.',
     intro: 'Stoßwellen werden von außen über die Haut abgegeben. In Betracht kommen sie zum Beispiel bei Kalkschulter oder anhaltendem Fersenschmerz.',
     sections: [
       { title: 'Ablauf', text: 'Nach der Untersuchung wird der Behandlungskopf mit Kontaktgel über die betroffene Stelle geführt. Die Intensität richtet sich nach Befund und Verträglichkeit. Meist sind mehrere Sitzungen geplant.' },
@@ -52,7 +52,7 @@ export const services: Service[] = [
   {
     slug: 'prp-acp',
     title: 'PRP / ACP',
-    teaser: 'Ergänzende Behandlung mit aufbereitetem Eigenblut.',
+    teaser: 'Moderne Therapie mittels aufbereitetem Eigenblut.',
     intro: 'Aus einer kleinen Blutprobe wird durch Zentrifugieren plättchenreiches Plasma gewonnen und an die betroffene Stelle injiziert, bei Bedarf unter Ultraschallkontrolle.',
     sections: [
       { title: 'Mögliche Anwendungen', items: ['Leichte bis mittlere Kniearthrose mit anhaltenden Beschwerden', 'Chronische Sehnenprobleme, etwa der Tennisellenbogen'] },
@@ -62,7 +62,7 @@ export const services: Service[] = [
   {
     slug: 'akupunktur',
     title: 'Akupunktur',
-    teaser: 'Ergänzend bei länger anhaltenden Schmerzen.',
+    teaser: 'Zusätzliche Schmerztherapie, insbesondere bei chronischen Schmerzen.',
     intro: 'Akupunktur bieten wir ergänzend an, etwa bei länger bestehenden Rücken- oder Nackenschmerzen und bei Kniearthrose. Sie ersetzt nicht die Abklärung der Ursache.',
     sections: [
       { title: 'Ablauf', text: 'Nach Gespräch und Untersuchung werden feine, sterile Einmalnadeln gesetzt, die für eine bestimmte Zeit verbleiben.' },
@@ -72,7 +72,7 @@ export const services: Service[] = [
   {
     slug: 'arthrose',
     title: 'Arthrose',
-    teaser: 'Gelenkverschleiß an Knie, Hüfte, Hand und Schulter.',
+    teaser: 'Konservative Therapiemaßnahmen bei Gelenkbeschwerden.',
     intro: 'Arthrose ist eine Erkrankung des Gelenks, bei der vor allem der Knorpel abgebaut wird. Typisch sind Anlaufschmerz, Belastungsschmerz und eingeschränkte Beweglichkeit.',
     sections: [
       { title: 'Diagnostik', text: 'Gespräch und Untersuchung, bei Bedarf Ultraschall, Röntgen oder MRT.' },
