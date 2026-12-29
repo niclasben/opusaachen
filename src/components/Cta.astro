@@ -1,10 +1,41 @@
 ---
 import BookAppointment from './BookAppointment.astro';
+import { practice } from '@/data/practice';
+
+const query = encodeURIComponent(`${practice.street}, ${practice.zip} ${practice.city}`);
 ---
 <section class="bg-navy text-sand">
-  <div class="container-x section">
-    <h2 class="text-[length:var(--text-2xl)] font-light">Termin vereinbaren</h2>
-    <p class="mt-6 max-w-[var(--measure)] text-sage">Für PrivatpatientInnen, Beihilfeberechtigte und SelbstzahlerInnen.</p>
-    <div class="mt-10"><BookAppointment variant="inverse" /></div>
+  <div class="container-x section grid gap-14 lg:grid-cols-12">
+    <div class="lg:col-span-5">
+      <h2 class="text-[length:var(--text-2xl)] font-light">Termin vereinbaren</h2>
+      <p class="mt-6 max-w-[var(--measure)] text-sage">Für PrivatpatientInnen, Beihilfeberechtigte und SelbstzahlerInnen.</p>
+      <div class="mt-10"><BookAppointment variant="inverse" /></div>
+    </div>
+    <div class="lg:col-span-6 lg:col-start-7">
+      <h2 class="text-[length:var(--text-xl)] font-light">So finden Sie uns</h2>
+      <div class="mt-6 grid gap-6 sm:grid-cols-2">
+        <address class="not-italic">{practice.street}<br />{practice.zip} {practice.city}</address>
+        <p><a href={`mailto:${practice.email}`} class="underline underline-offset-4">{practice.email}</a></p>
+      </div>
+      <!-- Karte erst nach Klick laden: vorher geht nichts an Google -->
+      <div class="mt-8 flex aspect-[4/3] flex-col items-center justify-center gap-4 border border-sage/50 p-6 text-center sm:aspect-[16/9]" data-map={`https://www.google.com/maps?q=${query}&output=embed`}>
+        <button type="button" class="cursor-pointer border border-sand/50 px-6 py-3 text-sm hover:bg-sand hover:text-navy">Karte anzeigen</button>
+        <p class="max-w-sm text-xs text-sage">Beim Anzeigen werden Daten, z. B. Ihre IP-Adresse, an Google übertragen.</p>
+      </div>
+      <a href={`https://www.google.com/maps/dir/?api=1&destination=${query}`} class="mt-4 inline-block text-sm underline underline-offset-4" rel="noopener" target="_blank">Route planen</a>
+    </div>
   </div>
 </section>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-map]').forEach((box) => {
+    box.querySelector('button')?.addEventListener('click', () => {
+      const frame = document.createElement('iframe');
+      frame.src = box.dataset.map!;
+      frame.title = 'Karte zum Standort der Praxis';
+      frame.className = 'h-full w-full border-0';
+      box.classList.remove('p-6');
+      box.replaceChildren(frame);
+    });
+  });
+</script>
