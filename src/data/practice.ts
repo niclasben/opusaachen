@@ -1,6 +1,6 @@
 // Stammdaten der Praxis – hier ändern, gilt für die ganze Website.
 export const practice = {
-  name: 'Privatpraxis Dr. Elke und Dr. Michael Benning',
+  name: 'Privatpraxis Drs. Elke und Michael Benning',
   subtitle: 'für Anästhesie und Orthopädie',
   street: 'Ronheider Berg 249',
   zip: '52076',
