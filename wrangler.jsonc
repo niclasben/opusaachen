@@ -1,5 +1,7 @@
 {
   "name": "opusaachen",
+  // Testadresse opusaachen.<konto>.workers.dev eingeschaltet lassen.
+  "workers_dev": true,
   "compatibility_date": "2026-10-01",
   "assets": { "directory": "./dist", "not_found_handling": "404-page" }
 }
