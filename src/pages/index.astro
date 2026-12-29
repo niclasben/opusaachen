@@ -10,7 +10,10 @@ const tiles = [
 ---
 <BaseLayout title="OPUS Aachen – Privatpraxis Dr. Elke Benning" description="Orthopädische Privatpraxis Dr. Elke Benning in Aachen.">
   <section class="container-x pt-8 pb-16">
-    <div class="shot-brief aspect-[4/3] sm:aspect-auto sm:h-[clamp(14rem,43vh,36rem)]"><span class="placeholder-tag">Bild folgt</span><p>Praxisfoto im Querformat.</p></div>
+    <img src="/images/empfang-1280.webp" srcset="/images/empfang-800.webp 800w, /images/empfang-1280.webp 1280w, /images/empfang-1920.webp 1920w"
+      sizes="(min-width: 1280px) 80rem, 100vw" width="1920" height="1280" fetchpriority="high"
+      alt="Empfang der Praxis mit Tresen, Wandbild und Wartebereich"
+      class="h-auto w-full" />
     <div class="mt-10 grid gap-6 lg:grid-cols-12 lg:gap-12">
       <h1 class="text-[length:var(--text-2xl)] font-light leading-[1.1] lg:col-span-5">Präzision, die bewegt.</h1>
       <div class="lg:col-span-6 lg:col-start-7">
