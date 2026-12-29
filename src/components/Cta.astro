@@ -13,10 +13,8 @@ const query = encodeURIComponent(`${practice.street}, ${practice.zip} ${practice
     </div>
     <div class="lg:col-span-6 lg:col-start-7">
       <h2 class="text-[length:var(--text-xl)] font-light">So finden Sie uns</h2>
-      <div class="mt-6 grid gap-6 sm:grid-cols-2">
-        <address class="not-italic">{practice.street}<br />{practice.zip} {practice.city}</address>
-        <p><a href={`mailto:${practice.email}`} class="underline underline-offset-4">{practice.email}</a></p>
-      </div>
+      <p class="mt-6"><a href={`mailto:${practice.email}`} class="underline underline-offset-4">{practice.email}</a></p>
+      <address class="mt-4 not-italic">{practice.street}<br />{practice.zip} {practice.city}</address>
       <!-- Karte erst nach Klick laden: vorher geht nichts an Google -->
       <div class="mt-8 flex aspect-[4/3] flex-col items-center justify-center gap-4 border border-sage/50 p-6 text-center sm:aspect-[16/9]" data-map={`https://www.google.com/maps?q=${query}&output=embed`}>
         <button type="button" class="cursor-pointer border border-sand/50 px-6 py-3 text-sm hover:bg-sand hover:text-navy">Karte anzeigen</button>
