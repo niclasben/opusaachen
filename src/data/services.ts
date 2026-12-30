@@ -7,7 +7,7 @@ export interface Service {
   reasons: string[];
   approach: string;
   note: string;
-  image?: { name: string; alt: string };
+  image?: { name: string; alt: string; height: number };
 }
 
 export const services: Service[] = [
@@ -22,6 +22,7 @@ export const services: Service[] = [
   },
   {
     slug: 'arthrose',
+    image: { name: 'arthrose', height: 796, alt: 'Vergleich zweier Kniegelenke: links glatter Gelenkknorpel und Meniskus, rechts Arthrose mit Knorpelschäden und Rissen, Knochensporn und verengtem Gelenkspalt.' },
     title: 'Arthrose',
     teaser: 'Konservative Therapiemaßnahmen bei Gelenkbeschwerden.',
     intro: 'Bei Arthrose verändert sich vor allem der Gelenkknorpel. Unser Ziel ist, Beschwerden zu lindern und Beweglichkeit zu erhalten.',
@@ -31,7 +32,7 @@ export const services: Service[] = [
   },
   {
     slug: 'osteoporose',
-    image: { name: 'osteoporose', alt: 'Oberes Ende des Oberschenkelknochens im Schnitt in drei Stadien: Das innere Knochengerüst wird von links nach rechts lockerer.' },
+    image: { name: 'osteoporose', height: 660, alt: 'Oberes Ende des Oberschenkelknochens im Schnitt in drei Stadien: Das innere Knochengerüst wird von links nach rechts lockerer.' },
     title: 'Osteoporose',
     teaser: 'Abklärung Ihres Frakturrisikos, individualisierte Therapie und Vorsorge.',
     intro: 'Osteoporose bleibt oft lange unbemerkt. Eine rechtzeitige Einschätzung hilft, Knochenbrüchen vorzubeugen.',
