@@ -61,7 +61,7 @@ export const services: Service[] = [
     teaser: 'Moderne Therapie mittels aufbereitetem Eigenblut.',
     intro: 'Für PRP beziehungsweise ACP werden Bestandteile Ihres eigenen Blutes konzentriert und an die betroffene Stelle gegeben.',
     reasons: ['Leichte bis mittlere Arthrose des Kniegelenks', 'Länger bestehende Sehnenreizungen wie der Tennisellenbogen'],
-    approach: 'Wir nehmen wenig Blut ab, trennen es in der Zentrifuge und injizieren das Plasma, bei Bedarf unter Ultraschallkontrolle.',
+    approach: 'Wir nehmen wenig Blut ab, trennen es in der Zentrifuge und injizieren das Plasma, in der Regel unter Ultraschallkontrolle.',
     note: 'Die Wirkung ist nicht für alle Anwendungen gleich gut belegt und kann ausbleiben. Neuer Knorpel entsteht dadurch nach heutigem Kenntnisstand nicht nachweislich. Über Kosten und Alternativen sprechen wir vorab.',
   },
   {
