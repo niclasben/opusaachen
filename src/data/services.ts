@@ -7,6 +7,7 @@ export interface Service {
   reasons: string[];
   approach: string;
   note: string;
+  image?: { name: string; alt: string };
 }
 
 export const services: Service[] = [
@@ -30,6 +31,7 @@ export const services: Service[] = [
   },
   {
     slug: 'osteoporose',
+    image: { name: 'osteoporose', alt: 'Oberes Ende des Oberschenkelknochens im Schnitt in drei Stadien: Das innere Knochengerüst wird von links nach rechts lockerer.' },
     title: 'Osteoporose',
     teaser: 'Abklärung Ihres Frakturrisikos, individualisierte Therapie und Vorsorge.',
     intro: 'Osteoporose bleibt oft lange unbemerkt. Eine rechtzeitige Einschätzung hilft, Knochenbrüchen vorzubeugen.',

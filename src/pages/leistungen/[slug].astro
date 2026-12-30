@@ -9,7 +9,7 @@ export function getStaticPaths() {
 const { service: s } = Astro.props as { service: Service };
 ---
 <BaseLayout title={`${s.title} – OPUS Aachen`} description={s.teaser}>
-  <PageIntro title={s.title} lead={s.intro} />
+  <PageIntro title={s.title} lead={s.intro} image={s.image} />
   <section class="bg-white">
     <div class="container-x section grid gap-12 lg:grid-cols-12">
       <div class="lg:col-span-5">
