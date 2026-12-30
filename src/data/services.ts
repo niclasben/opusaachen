@@ -60,6 +60,7 @@ export const services: Service[] = [
   },
   {
     slug: 'prp-acp',
+    image: { name: 'prp-acp', height: 1150, alt: 'Ablauf der PRP-Behandlung in vier Schritten: Blutentnahme, Zentrifugation, Trennung der Blutbestandteile und Aufziehen des PRP in eine Spritze.' },
     title: 'PRP / ACP',
     teaser: 'Moderne Therapie mittels aufbereitetem Eigenblut.',
     intro: 'Für PRP beziehungsweise ACP werden Bestandteile Ihres eigenen Blutes konzentriert und an die betroffene Stelle gegeben.',
