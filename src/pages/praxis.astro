@@ -3,12 +3,24 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageIntro from '@/components/PageIntro.astro';
 import Cta from '@/components/Cta.astro';
 import { gmbh } from '@/data/practice';
-const rooms = ['Empfang', 'Wartebereich', 'Behandlungsraum', 'Eingriffsraum'];
+const rooms = [
+  { name: 'Empfang', image: 'praxis-empfang' },
+  { name: 'Wartebereich', image: 'praxis-wartebereich' },
+  { name: 'Behandlungszimmer', image: 'praxis-behandlungsraum' },
+  { name: 'Eingriffsraum', image: 'praxis-eingriffsraum' },
+];
 ---
 <BaseLayout title="Praxis – OPUS Aachen" description="Die Praxisräume am Ronheider Berg in Aachen.">
   <PageIntro title="Unsere Praxis" lead={`Die Privatpraxis Drs. Elke und Michael Benning bildet am Standort eine Praxisgemeinschaft mit der ${gmbh.name}: gemeinsame Räume und ein gemeinsamer Auftritt, aber rechtlich getrennte Praxen.`}>
     <ul class="mt-14 grid gap-4 sm:grid-cols-2">
-      {rooms.map((r) => <li class="shot-brief aspect-[3/2]"><span class="placeholder-tag">Bild folgt</span><p>{r}</p></li>)}
+      {rooms.map((r) => (
+        <li>
+          <figure>
+            <img src={`/images/${r.image}-1600.webp`} srcset={`/images/${r.image}-800.webp 800w, /images/${r.image}-1600.webp 1600w`} sizes="(min-width: 640px) 50vw, 100vw" width="1600" height="1067" alt={`${r.name} der Praxis`} loading="lazy" class="h-auto w-full" />
+            <figcaption class="mt-2 text-sm text-muted">{r.name}</figcaption>
+          </figure>
+        </li>
+      ))}
     </ul>
   </PageIntro>
   <Cta />
