@@ -1,16 +1,16 @@
 ---
-interface Props { title: string; lead?: string; image?: { name: string; alt: string; height: number; width?: number; photo?: boolean; caption?: string } }
+interface Props { title: string; lead?: string; image?: { name: string; alt: string; height: number; width?: number; photo?: boolean; caption?: string; small?: boolean } }
 const { title, lead, image } = Astro.props;
 const width = image?.width ?? 1600;
 ---
 <section class:list={['container-x pt-16 pb-16 lg:pt-24', image && 'grid items-center gap-10 lg:grid-cols-12']}>
-  <div class:list={[image && 'lg:col-span-5']}>
+  <div class:list={[image && (image.small ? 'lg:col-span-7' : 'lg:col-span-5')]}>
     <h1 class:list={['max-w-4xl font-light', image && title.split(' ').some((w) => w.length > 14) ? 'text-[length:var(--text-2xl)]' : 'text-[length:var(--text-3xl)]']}>{title}</h1>
     {lead && <p class="mt-8 max-w-[var(--measure)] text-[length:var(--text-lg)] text-muted">{lead}</p>}
     <slot />
   </div>
   {image && (
-    <figure class:list={['lg:col-span-7', image.photo && 'w-full lg:col-span-6 lg:col-start-7']}>
+    <figure class:list={['lg:col-span-7', image.photo && (image.small ? 'w-full lg:col-span-5 lg:col-start-8' : 'w-full lg:col-span-6 lg:col-start-7')]}>
       <a href={`/images/${image.name}-${width}.webp`} target="_blank" class="block cursor-zoom-in">
         <img src={`/images/${image.name}-${width}.webp`} srcset={`/images/${image.name}-800.webp 800w, /images/${image.name}-${width}.webp ${width}w`} sizes="(min-width: 1024px) 45rem, 100vw" width={width} height={image.height} alt={image.alt} class:list={['h-auto w-full', !image.photo && 'mix-blend-multiply']} />
       </a>
