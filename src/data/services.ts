@@ -7,7 +7,7 @@ export interface Service {
   reasons: string[];
   approach: string;
   note: string;
-  image?: { name: string; alt: string; height: number; width?: number; photo?: boolean };
+  image?: { name: string; alt: string; height: number; width?: number; photo?: boolean; caption?: string };
 }
 
 export const services: Service[] = [
@@ -43,6 +43,7 @@ export const services: Service[] = [
   },
   {
     slug: 'ultraschallgesteuerte-injektionen',
+    image: { name: 'us-injektion', width: 1024, height: 1024, photo: true, caption: 'Symbolbild, KI-generiert', alt: 'Injektion am Knie unter Ultraschallkontrolle.' },
     title: 'Ultraschallgesteuerte Injektionen',
     teaser: 'Injektionen an Gelenke, Schleimbeutel, Sehnenscheiden und die Wirbelsäule unter direkter Ultraschallkontrolle.',
     intro: 'Der Ultraschall zeigt Nadel und Zielstruktur in Echtzeit. So lässt sich das Medikament gezielt dort einbringen, wo es wirken soll.',
