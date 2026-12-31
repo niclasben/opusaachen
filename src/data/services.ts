@@ -7,12 +7,13 @@ export interface Service {
   reasons: string[];
   approach: string;
   note: string;
-  image?: { name: string; alt: string; height: number };
+  image?: { name: string; alt: string; height: number; width?: number; photo?: boolean };
 }
 
 export const services: Service[] = [
   {
     slug: 'muskuloskeletale-probleme',
+    image: { name: 'untersuchung-knie', width: 930, height: 814, photo: true, alt: 'Ärztliche Untersuchung eines Kniegelenks an einem sitzenden Patienten.' },
     title: 'Muskuloskeletale Probleme',
     teaser: 'Wir kümmern uns um Beschwerden an Rücken, Gelenken, Muskeln und Sehnen.',
     intro: 'Wenn eine Bewegung schmerzt oder nicht mehr wie gewohnt gelingt, suchen wir zuerst nach der Ursache und planen danach die Behandlung.',
