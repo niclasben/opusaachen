@@ -72,6 +72,7 @@ export const services: Service[] = [
   },
   {
     slug: 'akupunktur',
+    image: { name: 'akupunktur', width: 940, height: 798, photo: true, alt: 'Akupunktur am Knie bei einem sitzenden Patienten.' },
     title: 'Akupunktur',
     teaser: 'Zusätzliche Schmerztherapie, insbesondere bei chronischen Schmerzen.',
     intro: 'Akupunktur kann eine Schmerzbehandlung begleiten. Vorher klären wir, woher die Beschwerden kommen.',
