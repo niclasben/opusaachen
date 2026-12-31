@@ -53,6 +53,7 @@ export const services: Service[] = [
   },
   {
     slug: 'stosswellentherapie',
+    image: { name: 'stosswellentherapie', width: 1024, height: 1024, photo: true, caption: 'Symbolbild, KI-generiert', alt: 'Stoßwellentherapie an der Ferse.' },
     title: 'Stoßwellentherapie',
     teaser: 'Gezielte Therapie bei Beschwerden der Sehnen und ihrer Ansätze, häufig an Fuß, Schulter und Ellenbogen.',
     intro: 'Stoßwellen sind kurze Druckimpulse, die ohne Schnitt und ohne Nadel von außen auf das Gewebe wirken.',
