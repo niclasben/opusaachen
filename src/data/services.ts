@@ -48,7 +48,7 @@ export const services: Service[] = [
     teaser: 'Injektionen an Gelenke, Schleimbeutel, Sehnenscheiden und die Wirbelsäule unter direkter Ultraschallkontrolle.',
     intro: 'Der Ultraschall zeigt Nadel und Zielstruktur in Echtzeit. So lässt sich das Medikament gezielt dort einbringen, wo es wirken soll.',
     reasons: ['Gereizte Gelenke', 'Entzündete Schleimbeutel oder Sehnenscheiden', 'Ausgewählte Beschwerden an der Wirbelsäule'],
-    approach: 'Nach Untersuchung und Aufklärung desinfizieren wir die Haut und führen die Nadel unter Sicht. Verwendet werden je nach Befund örtliche Betäubungsmittel, Cortison oder Hyaluronsäure.',
+    approach: 'Nach Untersuchung und Aufklärung desinfizieren wir die Haut und führen die Nadel unter Ultraschallkontrolle gezielt an die betroffene Stelle. Verwendet werden je nach Befund örtliche Betäubungsmittel, Cortison oder Hyaluronsäure.',
     note: 'Belasten Sie die behandelte Stelle zunächst zurückhaltend. Nehmen Schmerz oder Schwellung deutlich zu oder treten Rötung oder Fieber auf, melden Sie sich bitte sofort ärztlich.',
   },
   {
