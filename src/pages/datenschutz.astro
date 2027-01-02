@@ -1,9 +1,41 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageIntro from '@/components/PageIntro.astro';
+import { practice } from '@/data/practice';
 ---
 <BaseLayout title="Datenschutz – OPUS Aachen" description="Datenschutzerklärung der Privatpraxis Drs. Elke und Michael Benning.">
-  <PageIntro title="Datenschutzerklärung">
-    <p class="mt-8 max-w-[var(--measure)] text-muted"><span class="placeholder-tag">Platzhalter</span> Zu ergänzen und rechtlich zu prüfen: Verantwortliche, Hosting (Cloudflare), E-Mail-Anbieter, Online-Buchung (tomedo), Google Maps (Laden erst nach Klick), Betroffenenrechte, Aufsichtsbehörde.</p>
+  <PageIntro title="Datenschutz&shy;erklärung">
+    <div class="legal-text mt-10 max-w-[var(--measure)]">
+      <h2>1. Verantwortliche und Kontakt</h2>
+      <p>Diese Datenschutzerklärung gilt für die Website opus-aachen.de. Sie beschreibt, wie wir Ihre personenbezogenen Daten beim Besuch der Website, bei Anfragen per E-Mail oder Telefon und bei der Online-Terminbuchung verarbeiten. Über die Verarbeitung von Behandlungsdaten informieren wir gesondert in der Praxis.</p>
+      <p>Verantwortlich ist Dr. Elke Benning, {practice.name} {practice.subtitle}, {practice.street}, {practice.zip} {practice.city}.<br />E-Mail: {practice.email}<br />Telefon: {practice.phone}</p>
+      <p>Datenschutzbeauftragter: Dr. Michael Benning, erreichbar unter der oben genannten Anschrift und E-Mail-Adresse.</p>
+
+      <h2>2. Hosting und Server-Logfiles</h2>
+      <p>Beim Aufruf der Website verarbeiten wir technisch notwendige Daten: IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Referrer sowie Angaben zu Browser und Betriebssystem. Dies ist nötig, um die Website auszuliefern und vor Angriffen zu schützen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse ist der sichere und stabile Betrieb. Protokolldaten werden nur so lange gespeichert, wie es für Betrieb und Sicherheit erforderlich ist, in der Regel höchstens 31 Tage.</p>
+      <p>Die Website wird über Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA, betrieben. Die Übermittlung in die USA stützt sich auf den Angemessenheitsbeschluss zum EU-US Data Privacy Framework, hilfsweise auf Standardvertragsklauseln. Cloudflare kann zur Abwehr von Angriffen ein technisch notwendiges Cookie setzen (§ 25 Abs. 2 Nr. 2 TDDDG).</p>
+      <p>Wir verwenden keine Analyse-, Tracking- oder Werbedienste. Schriftarten werden von unserer eigenen Website geladen.</p>
+
+      <h2>3. Kontakt per E-Mail und Telefon</h2>
+      <p>Wenn Sie uns kontaktieren, verarbeiten wir Ihren Namen, Ihre Kontaktdaten und den Inhalt Ihrer Anfrage, um diese zu beantworten und Termine abzustimmen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO oder, bei allgemeinen Anfragen, Art. 6 Abs. 1 lit. f DSGVO.</p>
+      <p>E-Mails sind in der Regel auf dem Transportweg verschlüsselt, aber nicht Ende-zu-Ende. Teilen Sie uns freiwillig Gesundheitsdaten mit, verarbeiten wir diese auf Grundlage Ihrer Einwilligung (Art. 9 Abs. 2 lit. a DSGVO).</p>
+      <p>Unser E-Mail-Postfach wird bei der IONOS SE, Elgendorfer Straße 57, 56410 Montabaur, betrieben. Anfragen löschen wir nach Erledigung, soweit keine Aufbewahrungspflichten entgegenstehen.</p>
+
+      <h2>4. Online-Terminbuchung über arzt-direkt</h2>
+      <p>Für die Online-Terminbuchung verlinken wir auf den Terminkalender arzt-direkt der zollsoft GmbH, Ernst-Haeckel-Platz 5/6, 07745 Jena. Mit dem Klick auf den Link verlassen Sie unsere Website. Die zollsoft GmbH verarbeitet die Buchungsdaten in unserem Auftrag (Art. 28 DSGVO). Die Daten werden in unser Praxisverwaltungssystem tomedo übernommen.</p>
+      <p>Verarbeitet werden die im Buchungsformular abgefragten Angaben, insbesondere Name, Kontaktdaten, Terminart und Terminzeit. Schon die Terminart kann Rückschlüsse auf Ihre Gesundheit zulassen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, für Gesundheitsdaten Ihre ausdrückliche Einwilligung (Art. 9 Abs. 2 lit. a DSGVO). Sie können diese jederzeit mit Wirkung für die Zukunft widerrufen.</p>
+      <p>Terminerinnerungen senden wir Ihnen per E-Mail, wenn Sie bei der Buchung eingewilligt haben (Art. 6 Abs. 1 lit. a DSGVO). Die Einwilligung können Sie jederzeit widerrufen.</p>
+      <p>Kommt es zu einer Behandlung, bewahren wir die Behandlungsdokumentation zehn Jahre nach Abschluss der Behandlung auf (§ 630f Abs. 3 BGB). Andere Buchungsdaten löschen wir, sobald sie nicht mehr benötigt werden.</p>
+
+      <h2>5. Google Maps</h2>
+      <p>Die Karte zum Praxisstandort wird erst geladen, wenn Sie auf „Karte anzeigen“ klicken. Dann werden Daten, insbesondere Ihre IP-Adresse, an Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland, übermittelt; eine Verarbeitung durch Google LLC in den USA ist möglich (Data Privacy Framework). Google kann dabei Cookies setzen. Rechtsgrundlage ist Ihre Einwilligung durch den Klick (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Sie wirkt für den jeweiligen Seitenaufruf. Weitere Informationen: policies.google.com/privacy.</p>
+      <p>Beim Klick auf „Route planen“ oder auf Links zu anderen Websites, etwa opus-benning.de, verlassen Sie unsere Website. Dort gelten die jeweiligen Datenschutzhinweise.</p>
+
+      <h2>6. Ihre Rechte</h2>
+      <p>Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung (Art. 18), Datenübertragbarkeit (Art. 20), Widerspruch (Art. 21) und Widerruf einer Einwilligung (Art. 7 Abs. 3).</p>
+      <p>Sie können sich bei einer Aufsichtsbehörde beschweren. Für uns zuständig ist die Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen, Kavalleriestraße 2–4, 40213 Düsseldorf.</p>
+      <p>Die Bereitstellung Ihrer Daten ist freiwillig; ohne die nötigen Angaben können wir jedoch keinen Termin vergeben. Eine automatisierte Entscheidungsfindung findet nicht statt.</p>
+      <p>Stand: 02.01.2027</p>
+    </div>
   </PageIntro>
 </BaseLayout>
