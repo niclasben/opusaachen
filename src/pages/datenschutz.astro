@@ -4,8 +4,8 @@ import PageIntro from '@/components/PageIntro.astro';
 import { practice } from '@/data/practice';
 ---
 <BaseLayout title="Datenschutz – OPUS Aachen" description="Datenschutzerklärung der Privatpraxis Drs. Elke und Michael Benning.">
-  <PageIntro title="Datenschutz&shy;erklärung">
-    <div class="legal-text mt-10 max-w-[var(--measure)]">
+  <PageIntro title={'Datenschutz\u00ADerklärung'}>
+    <div class="legal-text mt-10 [&_p]:mt-3 max-w-[var(--measure)]">
       <h2>1. Verantwortliche und Kontakt</h2>
       <p>Diese Datenschutzerklärung gilt für die Website opus-aachen.de. Sie beschreibt, wie wir Ihre personenbezogenen Daten beim Besuch der Website, bei Anfragen per E-Mail oder Telefon und bei der Online-Terminbuchung verarbeiten. Über die Verarbeitung von Behandlungsdaten informieren wir gesondert in der Praxis.</p>
       <p>Verantwortlich ist Dr. Elke Benning, {practice.name} {practice.subtitle}, {practice.street}, {practice.zip} {practice.city}.<br />E-Mail: {practice.email}<br />Telefon: {practice.phone}</p>
